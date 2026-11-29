@@ -267,3 +267,5 @@ vendor.usb.use_gadget_hal=1
 # WiFi
 wifi.aware.interface=wifi-aware0
 
+# Touch bug fix
+persist.vendor.hostprocess.waterproof=false
