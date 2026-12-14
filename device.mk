@@ -167,8 +167,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.composer3-V1-ndk.vendor 
 
 # DRM
-PRODUCT_PACKAGES += duck_rkp
-
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
