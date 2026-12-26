@@ -545,3 +545,6 @@ $(call inherit-product, vendor/xiaomi/onyx/onyx-vendor.mk)
 
 # LeicaCamera
 $(call inherit-product-if-exists, vendor/xiaomi/onyx-leicacamera/onyx-leicacamera-vendor.mk)
+
+# ChargeService
+$(call inherit-product-if-exists, packages/apps/ChargeService/chargeservice.mk)
